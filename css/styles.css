@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body{
+    font-family: "IBM Plex Sans", sans-serif;
+}
+
+.flexible{
+    display: flex;
+}
+
+.spacing-between{
+    justify-content: space-between;
+}
+
+.spacing-evenly{
+    justify-content: space-evenly;
+}
+
+.centering{
+    align-items: center;
+}
+
+.container{
+    max-width: 1312px;
+    margin: auto;
+}
+
+.wrapper{
+    height: 100px;
+    position: sticky;
+    top: 0px;
+    background-color: #fff;
+    z-index: 9999999;
+}
+
+.nav-userprofile {
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #69306d;
+}
+
+.nav-list, .nav-divider, .nav-bar{
+    column-gap: 60px;
+}
+
+.fonting a{
+    font-size: 16px;
+    line-height: 100%;
+    font-weight: 400;
+    color: #000000;
+}

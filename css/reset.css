@@ -47,8 +47,9 @@ table {
 }
 
 a {
-  text-decoration: none;
-  cursor: pointer;
+	color: inherit;
+	text-decoration: none;
+	cursor: pointer;
 }
 
 button{
