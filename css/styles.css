@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 body{
     font-family: "IBM Plex Sans", sans-serif;
@@ -22,13 +23,13 @@ body{
 .container{
     max-width: 1312px;
     margin: auto;
+    background-color: #fff;
 }
 
 .wrapper{
     height: 100px;
     position: sticky;
     top: 0px;
-    background-color: #fff;
     z-index: 9999999;
 }
 
@@ -49,4 +50,167 @@ body{
     line-height: 100%;
     font-weight: 400;
     color: #000000;
+}
+
+/* everything up belongs to header */
+
+.product-gallery, .main-frame{
+    height: 535px;
+}
+
+.product-gallery{
+    width: 91px;
+}
+
+.main-frame{
+    width: 535px;
+}
+
+.image-list{
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.product{
+    column-gap: 20px;
+}
+
+.main-frame{
+    margin-right: 50px;
+}
+
+.hero{
+    margin-top: 70px;
+}
+
+.image-list, .main-frame{
+    border-radius: 10px;
+}
+
+.describtion-font{
+    font-family: 'Open Sans', sans-serif;
+}
+
+.product-describtion{
+    font-style: bold;
+    font-weight: 700;
+    font-size: 33px;
+    line-height: 40px;
+    letter-spacing: 4%;
+    color: #000000;
+    width: 571px;
+    height: 80px;
+    margin-bottom: 16px;
+}
+
+.rating-numbers{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 2%;
+}
+
+.stars-rating{
+    column-gap: 15px;
+}
+
+.pricetag-dollar{
+    margin-top: 46px;
+    margin-bottom: 46px;
+    font-size: 30px;
+    color: #69306D;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 4%;
+}
+
+.color-selection{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #000000;
+}
+
+.color-button1, .color-button2{
+    width: 52px;
+    height: 52px;
+    border-radius: 10px;
+    padding: 0px;
+}
+
+.color-button1{
+    background-color: #B7D0C1;
+}
+
+.color-button2{
+    background-color: #CCC8C9;
+}
+
+.coloring-buttons{
+    column-gap: 20px;
+    margin-top: 16px;
+    margin-bottom: 46px;
+}
+
+.cart-divider{
+    column-gap: 20px;
+}
+
+.add-to-cart{
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-align: center;
+    font-weight: 600;
+    color: #69306D;
+    background-color: #F2D7EE;
+    border-radius: 10px;
+    width: 482px;
+    height: 65px;
+    padding: 0px;
+}
+
+.favourite-heart{
+    border: solid 1px #69306D;
+    border-radius: 10px;
+    width: 91px;
+    height: 65px;
+    padding: 0px;
+}
+
+.buynow-button{
+    width: 593px;
+    height: 65px;
+    border-radius: 10px;
+    background-color: #69306D;
+    margin-top: 30px;
+    color: #FAF6EF;
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 2%;
+    text-align: center;
+    padding: 0px;
+}
+
+/* stars mhm ყურადღება არ მიაქციოთ მაინტერესებდა :D*/
+/* .stars{
+    position: relative;
+    display: inline-block;
+
+}
+
+.star-parent{
+    display: block;
+}
+
+.star-child{
+    position: absolute;
+    top: 52%;
+    left: 51%;
+    transform: translate(-50%, -50%);
+} */
+
+footer{
+    margin-top: 300px;
 }
